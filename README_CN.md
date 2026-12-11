@@ -36,7 +36,7 @@
 
 ## 环境要求
 
-- **Go 1.27.4+**（`go.mod` 声明 `go 1.27.4`）
+- **Go 1.27.5+**（`go.mod` 声明 `go 1.27.5`）
 - `github.com/redis/go-redis/v9` —— 仅当你 import `redissource` 时
 - `github.com/soulteary/http-kit/v2` —— 仅当你 import `remotesource` 时
 
